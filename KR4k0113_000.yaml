@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4k0113/kf/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 風流悟清坐花散人著目録第一回圖佳偶不識假女是真男悟幼囤失卻美人存醜婦第二回以妻易妻暗中交易矢節失節死後重逢第三回花社女春官三推鼎甲客籍男西子屢掇巍科第四回莫拿我慣遭國法賊都頭屢建奇功第五回百花庵雙尼私獲雋孤注漢得子更成名第六回活花報活人變畜現因果現世償妻第七回伉儷無情麗春院元君雪憤淫冤得白蕊珠宮二美酬恩第八回買媒説合蓋為樓前羡慕疑鬼驚途那知死後還魂
+  hash: sha256:00d8cb7d0caec24275dfd1a4fa9c2291c03107bd2dcfb924d233e36e0c2dd8af
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4k0113_kf_000-h.1}
+metadata:
+  title: 風流悟
+  edition:
+    short: kf
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0113.xml
+hash: sha256:04d2125614eced680ca3d0724d2072eeb44f9e20bdde8c6fca37ce1cff441de4

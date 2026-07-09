@@ -1,0 +1,129 @@
+canonical_identifier: bkk:krp/KR4k0113/kf/v1
+canonical_location: https://kanripo.org/bkk/KR4k0113/kf/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0113_000-kf.yaml, hash: 'sha256:e3742c983a30f888c70fb5bb880d9a1f9b22d2e438a8705f75767af89de31d3c'}
+  - {seq: 1, filename: KR4k0113_001-kf.yaml, hash: 'sha256:2bc66f9c7781374abc2085ce2837c06d2996fcdbe724a2e0a72b507cb44f8e73'}
+  - {seq: 2, filename: KR4k0113_002-kf.yaml, hash: 'sha256:fe5538ed12d5471fc5bd95471c71898bee835c32386abb972e63a6434ef3d664'}
+  - {seq: 3, filename: KR4k0113_003-kf.yaml, hash: 'sha256:d40b2ff03d46e2a3c18d613e562ffd2e0351c71bf792bdb74b6a185d2bc18f31'}
+  - {seq: 4, filename: KR4k0113_004-kf.yaml, hash: 'sha256:6e854cc08f7f79b0732417e00042ef0d2ba99a3d60679b1dac18ef3cd29b3c78'}
+  - {seq: 5, filename: KR4k0113_005-kf.yaml, hash: 'sha256:926c0b655c64bf095454e0fd0dfc9370d54891c0da2e3c0ac128686551befb2a'}
+  - {seq: 6, filename: KR4k0113_006-kf.yaml, hash: 'sha256:81cd769c1426f81fe4b1771ae6cf66ed44af9be1ccb9865938bcc7bd688a34ca'}
+  - {seq: 7, filename: KR4k0113_007-kf.yaml, hash: 'sha256:215eef8d37d7540c01a5d8fe26c109e57499989f0932cbb523b6b520d858f918'}
+  - {seq: 8, filename: KR4k0113_008-kf.yaml, hash: 'sha256:85f391ec59e8c803121b6c1bd3922ce40e524f44fe41f8abcc2a839e23387970'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0113_000-kf.markers.yaml, hash: 'sha256:1c5edf0f08474b608d4115b7885aa67922f05deed2a101ceb1866aeee2bd9a09'}
+  - {seq: 1, role: markers, filename: assets/KR4k0113_001-kf.markers.yaml, hash: 'sha256:e46cadafbb8cc19f0472605223978980cca8895053a2e84d3241c4a455c440b8'}
+  - {seq: 2, role: markers, filename: assets/KR4k0113_002-kf.markers.yaml, hash: 'sha256:f50c770b7f83f0f874bee46fa9eab5be7512a02178f63a7b24117ebc599b28d0'}
+  - {seq: 3, role: markers, filename: assets/KR4k0113_003-kf.markers.yaml, hash: 'sha256:8ea97e78c412f9f23879b80306ec694c5c09925b6639674fdbc534053eabc6dd'}
+  - {seq: 4, role: markers, filename: assets/KR4k0113_004-kf.markers.yaml, hash: 'sha256:c8f9c30a650857a0d9bed08f5ba3da5955352321043fe424037d94e41ac85af6'}
+  - {seq: 5, role: markers, filename: assets/KR4k0113_005-kf.markers.yaml, hash: 'sha256:8a67637aad801171d868463b564b993ae005de647ad9804f6f661e2ad6cae3f3'}
+  - {seq: 6, role: markers, filename: assets/KR4k0113_006-kf.markers.yaml, hash: 'sha256:29dabf3cee381b7cb725a9ad5ca577e81ac399e53873e138a986bd12a6af20ef'}
+  - {seq: 7, role: markers, filename: assets/KR4k0113_007-kf.markers.yaml, hash: 'sha256:73ee5be4063536383f93edf644aaa722cc0e111a64d5f306c7d96e3590c25cb4'}
+  - {seq: 8, role: markers, filename: assets/KR4k0113_008-kf.markers.yaml, hash: 'sha256:b9dfc283709c79b7bde85c2c20ec74c18ea851afb862f25ba121582ed81b059a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0113_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 175
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4k0113_kf_001-h.1
+    span:
+    - body
+    - 0
+    - 9368
+  label: 第一回
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4k0113_kf_002-h.1
+    span:
+    - body
+    - 0
+    - 9798
+  label: 第二回
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4k0113_kf_003-h.1
+    span:
+    - body
+    - 0
+    - 8787
+  label: 第三回
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4k0113_kf_004-h.1
+    span:
+    - body
+    - 0
+    - 14307
+  label: 第四回
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4k0113_kf_005-h.1
+    span:
+    - body
+    - 0
+    - 8923
+  label: 第五回
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4k0113_kf_006-h.1
+    span:
+    - body
+    - 0
+    - 10891
+  label: 第六回
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4k0113_kf_007-h.1
+    span:
+    - body
+    - 0
+    - 8320
+  label: 第七回
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR4k0113_kf_008-h.1
+    span:
+    - body
+    - 0
+    - 8975
+  label: 第八回
+  type: section
+  level: 1
+metadata:
+  title: 風流悟
+  identifiers:
+    krp: KR4k0113
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0113.xml
+  edition:
+    short: kf
+hash: sha256:3e482bbe1ae14e0751ea36218ea364c5f4a048759678edc600c472bb863141b8
